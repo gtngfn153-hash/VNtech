@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>शिल्प टेक (ShilpTech) — स्मार्ट गैजेट्स और हैंडमेड गेम्स</title>
+  <title>VN Tech — स्मार्ट गैजेट्स और हैंडमेड गेम्स</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -50,12 +50,12 @@
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-stone-200">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
       <a href="#home" class="flex items-center gap-2.5 shrink-0">
-        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-orange-500 to-amber-600 flex items-center justify-center text-white font-bold text-lg shadow-sm">
-          श
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-orange-500 to-amber-600 flex items-center justify-center text-white font-bold text-sm tracking-tight shadow-sm">
+          VN
         </div>
         <div class="leading-tight">
-          <div id="headerBrandName" class="font-bold text-stone-900 text-base sm:text-lg tracking-tight">शिल्प टेक</div>
-          <div class="text-[11px] text-stone-500 hidden sm:block">ShilpTech Store</div>
+          <div id="headerBrandName" class="font-bold text-stone-900 text-base sm:text-lg tracking-tight">VN Tech</div>
+          <div class="text-[11px] text-stone-500 hidden sm:block">Smart Gadgets & Craft</div>
         </div>
       </a>
 
@@ -239,8 +239,8 @@
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-stone-800">
         <div>
           <div class="flex items-center gap-2.5 mb-3">
-            <div class="w-8 h-8 rounded-lg bg-orange-500 text-white font-bold flex items-center justify-center">श</div>
-            <span class="font-bold text-white text-lg">शिल्प टेक (ShilpTech)</span>
+            <div class="w-8 h-8 rounded-lg bg-orange-500 text-white font-bold text-xs flex items-center justify-center">VN</div>
+            <span class="font-bold text-white text-lg">VN Tech</span>
           </div>
           <p class="text-sm text-stone-400 leading-relaxed">
             यूनिक इलेक्ट्रॉनिक गैजेट्स, DIY साइंस किट्स और हाथ से बने मज़ेदार क्राफ्ट व बोर्ड गेम्स का आपका अपना स्टोर।
@@ -250,8 +250,8 @@
         <div>
           <h3 class="font-semibold text-white mb-3">सीधे जुड़ें</h3>
           <div class="flex flex-col gap-2.5 text-sm">
-            <a id="footerWhatsappLink" href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-emerald-400 hover:text-emerald-300 transition">
-              <span>📱 WhatsApp पर मैसेज करें</span>
+            <a id="footerWhatsappLink" href="https://wa.me/916232182647" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-emerald-400 hover:text-emerald-300 transition">
+              <span>📱 WhatsApp: +91 6232182647</span>
             </a>
             <a id="footerInstaLink" href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-pink-400 hover:text-pink-300 transition">
               <span>📸 Instagram पेज देखें</span>
@@ -270,8 +270,8 @@
       </div>
 
       <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-stone-500">
-        <span>© 2026 शिल्प टेक स्टोर। सभी अधिकार सुरक्षित।</span>
-        <span class="text-stone-400">टिप: लाइव करने से पहले कोड में अपना असली WhatsApp नंबर व Instagram लिंक बदल लें।</span>
+        <span>© 2026 VN Tech। सभी अधिकार सुरक्षित।</span>
+        <span class="text-stone-400">ऑर्डर या पूछताछ: WhatsApp +91 6232182647</span>
       </div>
     </div>
   </footer>
@@ -346,9 +346,9 @@
     // 👇 यहाँ से अपने स्टोर का नाम, WhatsApp नंबर और Instagram लिंक आसानी से बदलें
     // =========================================================================
     const STORE_CONFIG = {
-      name: "शिल्प टेक (ShilpTech)",
-      whatsappNumber: "919999999999", // 91 के बाद अपना 10 अंकों का नंबर डालें (बिना स्पेस या + के)
-      instagramUrl: "https://instagram.com/shilptech.store"
+      name: "VN Tech",
+      whatsappNumber: "916232182647", // 91 के बाद अपना 10 अंकों का नंबर डालें (बिना स्पेस या + के)
+      instagramUrl: "https://instagram.com"
     };
 
     const PRODUCTS = [
@@ -423,14 +423,14 @@
     let searchQuery = "";
     let cart = {};
     try {
-      const saved = localStorage.getItem("shilptech_cart");
+      const saved = localStorage.getItem("vntech_cart");
       if (saved) cart = JSON.parse(saved);
     } catch (e) {
       cart = {};
     }
 
     function saveCart() {
-      try { localStorage.setItem("shilptech_cart", JSON.stringify(cart)); } catch (e) {}
+      try { localStorage.setItem("vntech_cart", JSON.stringify(cart)); } catch (e) {}
     }
 
     // Apply store links from config
